@@ -1,0 +1,396 @@
+body {
+    font-family: Arial /* Define a fonte padrão do site */
+}
+
+
+.header {
+    background: #2d0a57; /* Cor de fundo do cabeçalho */
+    color: white; /* Cor do texto */
+}
+
+.topo {
+    display: flex; /* Ativa o flexbox */ /* Elementos lado a lado*/
+    align-items: center; /* Alinha verticalmente */
+    justify-content: space-between; /* Espaço entre os elementos */
+    padding: 10px 40px; /* Espaçamento interno */
+}
+
+.logo {
+    font-weight: bold; /* Deixa o texto em negrito */
+    font-size: 14px; /* Tamanho da fonte */
+    line-height: 14px; /* Altura da linha */
+}
+
+
+.busca {
+    width: 350px; /* Largura da barra de busca */
+    padding: 6px; /* Espaçamento interno */
+    border: none; /* Remove a borda */
+    background: #ddd; /* Cor de fundo */
+}
+
+.icons i {
+    margin-left: 15px; /* Espaço entre ícones */
+    font-size: 16px; /* Tamanho do ícone */
+    cursor: pointer; /* Mostra a mão ao passar o mouse */
+}
+
+.menu {
+    display: flex; /* Ativa flexbox */
+    justify-content: center; /* Centraliza os itens */
+    gap: 25px; /* Espaço entre os links */
+    padding: 10px; /* Espaçamento interno */
+    background: #2d0a57; /* Cor de fundo */
+    font-size: 12px; /* Tamanho do texto */
+}
+
+.menu a {
+    color: white; /* Cor dos links */
+    text-decoration: none; /* Remove sublinhado */
+}
+
+.beneficios {
+    display: flex; /* Flexbox */
+    justify-content: space-around; /* Espaço entre elementos */
+    background: #3b0f6f; /* Cor de fundo */
+    padding: 15px 0; /* Espaçamento vertical */
+    text-align: center; /* Centraliza texto */
+}
+
+.beneficios strong {
+    font-size: 18px; /* Tamanho do texto forte */
+}
+
+.beneficios small {
+    font-size: 11px; /* Tamanho do texto pequeno */
+}
+
+.marcas {
+    text-align: center; /* Centraliza conteúdo */
+    padding: 40px 20px 10px; /* Espaçamento */
+    background: #f5f5f5; /* Cor de fundo */
+}
+
+.marcas h2 {
+    font-family: 'Inter', sans-serif; /* Fonte */
+    font-size: 18px; /* Tamanho */
+    letter-spacing: 2px; /* Espaço entre letras */
+    margin-bottom: 30px; /* Espaço abaixo */
+}
+
+.logos {
+    display: flex; /* Flexbox */
+    justify-content: center; /* Centraliza */
+    gap: 60px; /* Espaço entre logos */
+    margin-bottom: 40px; /* Espaço abaixo */
+}
+
+.logos img {
+    height: 25px; /* Altura da imagem */
+    opacity: 0.8; /* Transparência */
+}
+
+
+.cards {
+    display: flex; /* Flexbox */
+    justify-content: center; /* Centraliza */
+    gap: 30px; /* Espaço entre cards */
+    padding: 20px; /* Espaçamento */
+    background: #f5f5f5; /* Cor de fundo */
+}
+
+.card {
+    width: 280px; /* Largura */
+    background: #000; /* Fundo preto */
+    border-radius: 6px; /* Bordas arredondadas */
+    overflow: hidden; /* Esconde excesso */
+    position: relative; /* Base para posicionamento absoluto */
+}
+
+.card img {
+    width: 100%; /* Ocupa toda largura */
+    display: block; /* Remove espaços extras */
+}
+
+
+.card button {
+    position: absolute; /* Posicionamento livre */
+    bottom: 15px; /* Distância do fundo */
+    left: 15px; /* Distância da esquerda */
+    background: #ffcc00; /* Cor do botão */
+    border: none; /* Remove borda */
+    padding: 10px 14px; /* Espaçamento */
+    font-weight: 600; /* Semi-negrito */
+    cursor: pointer; /* Mão ao passar */
+    border-radius: 4px; /* Bordas arredondadas */
+}
+
+.card button:hover {
+    background: #e6b800; /* Cor ao passar o mouse */
+}
+
+
+.lancamentos {
+    background: #f5f5f5; /* Fundo */
+    padding: 50px 20px; /* Espaçamento */
+    text-align: center; /* Centraliza */
+}
+
+
+.titulo {
+    display: flex; /* Flexbox */
+    align-items: center; /* Alinha vertical */
+    justify-content: center; /* Centraliza */
+    gap: 20px; /* Espaço */
+}
+
+.titulo span {
+    flex: 1; /* Ocupa espaço */
+    height: 1px; /* Altura da linha */
+    background: #999; /* Cor da linha */
+}
+
+.titulo h2 {
+    font-family: 'Inter', sans-serif; /* Fonte */
+    font-size: 18px; /* Tamanho */
+    letter-spacing: 2px; /* Espaçamento letras */
+}
+
+
+.carrossel {
+    display: flex; /* Flexbox */
+    align-items: center; /* Alinha */
+    justify-content: center; /* Centraliza */
+    margin-top: 40px; /* Espaço acima */
+    position: relative; /* Base para setas */
+}
+
+
+.seta {
+    background: none; /* Sem fundo */
+    border: none; /* Sem borda */
+    font-size: 30px; /* Tamanho */
+    cursor: pointer; /* Mão */
+    color: #000; /* Cor */
+}
+
+
+.produtos {
+    display: flex; /* Flexbox */
+    gap: 60px; /* Espaço */
+    padding: 0 20px; /* Espaço lateral */
+}
+
+.produto {
+    width: 220px; /* Largura */
+}
+
+.produto img {
+    width: 100%; /* Ajusta imagem */
+    margin-bottom: 10px; /* Espaço abaixo */
+}
+
+.produto p {
+    font-size: 14px; /* Tamanho texto */
+    margin-bottom: 10px; /* Espaço */
+}
+
+
+.preco {
+    background: #3b0f70; /* Cor */
+    color: #fff; /* Texto branco */
+    padding: 10px; /* Espaçamento */
+    border-radius: 20px; /* Bordas */
+    width: fit-content; /* Ajusta ao conteúdo */
+    margin: 10px auto; /* Centraliza */
+    font-weight: bold; /* Negrito */
+}
+
+
+.comprar {
+    background: #fff; /* Fundo branco */
+    border: 1px solid #000; /* Borda */
+    padding: 6px 12px; /* Espaçamento */
+    font-size: 12px; /* Tamanho */
+    cursor: pointer; /* Mão */
+}
+
+.comprar:hover {
+    background: #000; /* Fundo preto */
+    color: #fff; /* Texto branco */
+}
+
+
+.mais-vendidos {
+    background: #f5f5f5; /* Fundo */
+    padding: 50px 20px; /* Espaço */
+    text-align: center; /* Centraliza */
+}
+
+
+.mais-vendidos .produto img {
+    width: 180px; /* Tamanho imagem */
+    margin-bottom: 15px; /* Espaço */
+}
+
+
+.mais-vendidos {
+    background: #f3f3f3; /* Fundo */
+    padding: 50px 0; /* Espaço */
+}
+
+.titulo {
+    display: flex; /* Flexbox */
+    align-items: center; /* Alinha */
+    justify-content: center; /* Centraliza */
+    margin-bottom: 40px; /* Espaço */
+}
+
+.titulo span {
+    flex: 1; /* Ocupa espaço */
+    height: 1px; /* Linha */
+    background: #999; /* Cor */
+    margin: 0 20px; /* Espaço lateral */
+}
+
+.titulo h2 {
+    font-size: 18px; /* Tamanho */
+    letter-spacing: 2px; /* Espaço letras */
+}
+
+.carrossel {
+    position: relative; /* Base */
+    display: flex; /* Flexbox */
+    align-items: center; /* Alinha */
+    justify-content: center; /* Centraliza */
+}
+
+
+.produtos {
+    display: flex; /* Flexbox */
+    gap: 100px; /* Espaço */
+}
+
+
+.produto {
+    text-align: center; /* Centraliza */
+    width: 220px; /* Largura */
+}
+
+
+.produto img {
+    width: 170px; /* Largura */
+    height: 230px; /* Altura */
+    object-fit: contain; /* Ajuste da imagem */
+    margin-bottom: 15px; /* Espaço */
+}
+
+
+.produto p {
+    font-size: 13px; /* Tamanho */
+    margin-bottom: 10px; /* Espaço */
+}
+
+
+.preco {
+    background: #4b0082; /* Cor */
+    color: #fff; /* Texto */
+    padding: 10px 18px; /* Espaço */
+    border-radius: 25px; /* Borda */
+    display: inline-block; /* Ajuste */
+    font-size: 13px; /* Tamanho */
+    margin-bottom: 10px; /* Espaço */
+}
+
+
+.comprar {
+    border: 1px solid #000; /* Borda */
+    background: transparent; /* Sem fundo */
+    padding: 6px 18px; /* Espaço */
+    font-size: 11px; /* Tamanho */
+    cursor: pointer; /* Mão */
+}
+
+.comprar:hover {
+    background: #000; /* Fundo */
+    color: #fff; /* Texto */
+}
+
+.seta {
+    position: absolute; /* Livre */
+    background: none; /* Sem fundo */
+    border: none; /* Sem borda */
+    font-size: 28px; /* Tamanho */
+    cursor: pointer; /* Mão */
+    top: 35%; /* Posição vertical */
+}
+
+.esquerda {
+    left: 30px; /* Distância da esquerda */
+}
+
+.direita {
+    right: 30px; /* Distância da direita */
+}
+
+.footer {
+    background: #000; /* Fundo */
+    color: #fff; /* Texto */
+    font-family: Arial, sans-serif; /* Fonte */
+}
+
+.footer-container {
+    display: flex; /* Flexbox */
+    justify-content: space-between; /* Espaço */
+    padding: 40px; /* Espaço */
+    flex-wrap: wrap; /* Quebra linha */
+}
+
+.footer-col {
+    width: 18%; /* Largura */
+    min-width: 180px; /* Largura mínima */
+}
+
+.footer h3 {
+    font-size: 14px; /* Tamanho */
+    margin-bottom: 15px; /* Espaço */
+    font-weight: bold; /* Negrito */
+}
+
+.footer ul {
+    list-style: none; /* Remove bolinhas */
+    padding: 0; /* Remove espaço */
+}
+
+.footer ul li {
+    font-size: 13px; /* Tamanho */
+    margin-bottom: 8px; /* Espaço */
+    color: #ccc; /* Cor */
+}
+
+.footer p {
+    font-size: 13px; /* Tamanho */
+    margin: 5px 0; /* Espaço */
+    color: #ccc; /* Cor */
+}
+
+.pagamentos img {
+    width: 40px; /* Tamanho */
+    margin-right: 5px; /* Espaço */
+}
+
+.social img {
+    width: 40px; /* Tamanho */
+    margin: 5px; /* Espaço */
+}
+
+.selo {
+    width: 120px; /* Tamanho */
+}
+
+.footer-bottom {
+    background: #5a2ca0; /* Fundo */
+    text-align: center; /* Centraliza */
+    padding: 10px; /* Espaço */
+    font-weight: bold; /* Negrito */
+}

@@ -1,0 +1,509 @@
+body {
+    margin: 0; /* Remove a margem padrão da pagina */
+    font-family: 'Arial'; /* Define a fonte da página como Arial */
+}
+
+.header {
+    background: #2d0a57; /* Define a cor de fundo  */
+    color: white; /* Define a cor do texto */
+}
+
+.topo {
+    display: flex; /* Coloca os itens em linha */
+    align-items: center; /* Alinha os itens verticalmente */
+    justify-content: space-between; /* deixa os itens deixando um em cada lado */
+    padding: 10px 40px; /* Espaçamento interno */
+    color: white; /* Define a cor do texto */
+}
+
+.beneficios {
+    display: flex; /* Organiza os elementos lado a lado */
+    justify-content: space-around; /* Distribui os elementos com espaço ao redor */
+    background: #3b0f6f; /* Fundo roxo mais claro para a seção */
+    padding: 15px 0; /* Espaçamento interno vertical (15px) */
+    text-align: center; /* Centraliza o texto */
+}
+
+.beneficios strong {
+    font-size: 18px; /* Aumenta o tamanho do texto em negrito */
+}
+
+.beneficios small {
+    font-size: 11px; /* Diminui o tamanho do texto menor */
+}
+
+.logo {
+    font-weight: bold; /* Deixa o texto em negrito */
+    font-size: 14px; /* Define o tamanho da fonte */
+    line-height: 14px; /* Define a altura da linha do texto */
+}
+
+.busca {
+    width: 350px; /* Define a largura do campo de busca */
+    padding: 6px; /* Espaçamento interno do input */
+    border: none; /* Remove a borda padrão */
+    background: #ddd; /* Define fundo cinza claro */
+}
+
+.icons i {
+    margin-left: 15px; /* Espaço entre os ícones */
+    font-size: 16px; /* Tamanho dos ícones */
+    cursor: pointer; /* Cursor vira mãozinha */
+    color: white; /* Cor dos ícones branca */
+}
+
+.menu {
+    display: flex; /* Coloca os itens do menu em linha */
+    justify-content: center; /* Centraliza os itens */
+    gap: 25px; /* Espaçamento entre os links */
+    padding: 10px; /* Espaçamento interno */
+    background: #2d0a57; /* Fundo roxo do menu */
+    font-size: 12px; /* Tamanho da fonte do menu */
+}
+
+.menu a {
+    color: white; /* Define cor branca nos links */
+    text-decoration: none; /* Remove sublinhado dos links */
+}
+
+/* OBS: Aqui você repetiu a classe .beneficios novamente, isso é redundante */
+.beneficios {
+    display: flex; /* Organiza os elementos em linha */
+    justify-content: space-around; /* Espaça igualmente os elementos */
+    background: #3b0f6f; /* Fundo roxo */
+    padding: 15px 0; /* Espaçamento vertical */
+    text-align: center; /* Centraliza texto */
+}
+
+.beneficios strong {
+    font-size: 18px; /* Tamanho do texto forte */
+}
+
+.beneficios small {
+    font-size: 11px; /* Tamanho do texto pequeno */
+}
+
+.marcas {
+    text-align: center; /* Centraliza o texto */
+    padding: 40px 20px 10px; /* Espaçamento interno: cima, lados, baixo */
+    background: #f5f5f5; /* Fundo cinza claro */
+}
+
+.marcas h2 {
+    color: #000000; /* Cor preta no título */
+    font-family: 'Inter', sans-serif; /* Fonte Inter (se estiver carregada no HTML) */
+    font-size: 18px; /* Tamanho do título */
+    letter-spacing: 2px; /* Espaçamento entre letras */
+    margin-bottom: 30px; /* Espaço abaixo do título */
+}
+
+.logos {
+    display: flex; /* Organiza logos lado a lado */
+    justify-content: center; /* Centraliza as logos */
+    gap: 60px; /* Espaçamento entre logos */
+    margin-bottom: 40px; /* Espaço abaixo */
+}
+
+.logos img {
+    height: 25px; /* Define altura das imagens */
+    opacity: 0.8; /* Deixa a imagem um pouco transparente */
+}
+
+.cards {
+    display: flex; /* Coloca os cards lado a lado */
+    justify-content: center; /* Centraliza os cards */
+    gap: 30px; /* Espaçamento entre cards */
+    padding: 20px; /* Espaçamento interno */
+    background: #f5f5f5; /* Fundo cinza claro */
+}
+
+.card {
+    width: 280px; /* Largura do card */
+    background: #000; /* Fundo preto */
+    border-radius: 6px; /* Bordas arredondadas */
+    overflow: hidden; /* Esconde conteúdo que ultrapassar a borda */
+    position: relative; /* Necessário para posicionar o botão absoluto */
+}
+
+.card img {
+    width: 100%; /* Imagem ocupa toda largura */
+    display: block; /* Remove espaçamento extra em imagens */
+}
+
+.card button {
+    position: absolute; /* Permite posicionar em cima da imagem */
+    bottom: 15px; /* Distância da parte de baixo */
+    left: 15px; /* Distância da esquerda */
+    background: #ffcc00; /* Fundo amarelo */
+    border: none; /* Remove borda padrão */
+    padding: 10px 14px; /* Espaçamento interno */
+    font-weight: 600; /* Negrito médio */
+    cursor: pointer; /* Cursor de clique */
+    border-radius: 4px; /* Bordas arredondadas */
+}
+
+.card button:hover {
+    background: #e6b800; /* Cor muda ao passar o mouse */
+}
+
+.lancamentos {
+    background: #f5f5f5; /* Fundo cinza claro */
+    padding: 50px 20px; /* Espaçamento interno */
+    text-align: center; /* Centraliza o conteúdo */
+}
+
+.titulo {
+    display: flex; /* Coloca elementos lado a lado */
+    align-items: center; /* Alinha verticalmente no centro */
+    justify-content: center; /* Centraliza */
+    gap: 20px; /* Espaço entre os itens */
+}
+
+.titulo span {
+    flex: 1; /* Faz as linhas ocuparem espaço igual */
+    height: 1px; /* Altura de 1px (linha fina) */
+    background: #000000; /* Cor preta */
+}
+
+.titulo h2 {
+    color: #000000; /* Cor preta */
+    font-family: 'Inter', sans-serif; /* Fonte Inter */
+    font-size: 18px; /* Tamanho */
+    letter-spacing: 2px; /* Espaçamento das letras */
+}
+
+.seta {
+    background: none; /* Remove fundo */
+    border: none; /* Remove borda */
+    font-size: 30px; /* Tamanho do ícone seta */
+    cursor: pointer; /* Cursor de clique */
+    color: #000; /* Cor preta */
+}
+
+.produtos {
+    display: flex; /* Organiza produtos em linha */
+    gap: 60px; /* Espaço entre produtos */
+    padding: 0 20px; /* Espaçamento nas laterais */
+}
+
+.produto {
+    width: 220px; /* Largura do bloco produto */
+}
+
+.produto img {
+    width: 100%; /* Imagem ocupa toda largura do produto */
+    margin-bottom: 10px; /* Espaço abaixo da imagem */
+}
+
+.produto p {
+    font-size: 14px; /* Tamanho do texto */
+    margin-bottom: 10px; /* Espaço abaixo */
+    color: #000000; /* Texto preto */
+}
+
+.preco {
+    background: #3b0f70; /* Fundo roxo do preço */
+    color: #fff; /* Texto branco */
+    padding: 10px; /* Espaçamento interno */
+    border-radius: 20px; /* Arredonda o preço */
+    width: fit-content; /* Ajusta largura ao conteúdo */
+    margin: 10px auto; /* Centraliza horizontalmente */
+    font-weight: bold; /* Deixa em negrito */
+}
+
+.comprar {
+    background: #fff; /* Fundo branco */
+    border: 1px solid #000; /* Borda preta */
+    padding: 6px 12px; /* Espaçamento interno */
+    font-size: 12px; /* Tamanho da fonte */
+    cursor: pointer; /* Cursor de clique */
+}
+
+.comprar:hover {
+    background: #000; /* Fundo preto no hover */
+    color: #fff; /* Texto branco no hover */
+}
+
+/* OBS: Você repetiu várias classes como .mais-vendidos, .titulo, .produtos e .preco várias vezes.
+   O CSS sempre vai usar a última definição, então pode sobrescrever o anterior. */
+
+.mais-vendidos {
+    background: #f5f5f5; /* Fundo cinza claro */
+    padding: 50px 20px; /* Espaçamento interno */
+    text-align: center; /* Centraliza conteúdo */
+}
+
+.mais-vendidos .produto img {
+    width: 180px; /* Largura específica da imagem na seção mais vendidos */
+    margin-bottom: 15px; /* Espaço abaixo */
+}
+
+.mais-vendidos {
+    background: #f3f3f3; /* Fundo cinza mais claro (sobrescreve o anterior) */
+    padding: 50px 0; /* Espaçamento interno */
+}
+
+.titulo {
+    display: flex; /* Flexbox */
+    align-items: center; /* Centraliza verticalmente */
+    justify-content: center; /* Centraliza horizontalmente */
+    margin-bottom: 40px; /* Espaço abaixo */
+}
+
+.titulo span {
+    flex: 1; /* Linha ocupa espaço */
+    height: 1px; /* Altura fina */
+    background: #999; /* Linha cinza */
+    margin: 0 20px; /* Espaço lateral */
+}
+
+.titulo h2 {
+    color: #000000; /* Texto preto */
+    font-size: 18px; /* Tamanho */
+    letter-spacing: 2px; /* Espaçamento entre letras */
+}
+
+.carrossel {
+    position: relative; /* Necessário para posicionar setas */
+    display: flex; /* Flexbox */
+    align-items: center; /* Centraliza verticalmente */
+    justify-content: center; /* Centraliza horizontalmente */
+}
+
+.produtos {
+    display: flex; /* Produtos em linha */
+    gap: 100px; /* Espaçamento maior entre produtos */
+}
+
+.produto {
+    text-align: center; /* Centraliza texto */
+    width: 220px; /* Largura */
+}
+
+.produto img {
+    width: 170px; /* Largura da imagem */
+    height: 230px; /* Altura fixa */
+    object-fit: contain; /* Mantém proporção da imagem */
+    margin-bottom: 15px; /* Espaço abaixo */
+}
+
+.preco {
+    background: #4b0082; /* Fundo roxo mais forte */
+    color: #fff; /* Texto branco */
+    padding: 10px 18px; /* Espaçamento interno */
+    border-radius: 25px; /* Bordas arredondadas */
+    display: inline-block; /* Faz ficar como "etiqueta" */
+    font-size: 13px; /* Fonte menor */
+    margin-bottom: 10px; /* Espaço abaixo */
+}
+
+.comprar {
+    border: 1px solid #000; /* Borda preta */
+    background: transparent; /* Fundo transparente */
+    padding: 6px 18px; /* Espaçamento interno */
+    font-size: 11px; /* Fonte menor */
+    cursor: pointer; /* Cursor de clique */
+}
+
+.comprar:hover {
+    background: #000; /* Fundo preto ao passar o mouse */
+    color: #fff; /* Texto branco */
+}
+
+.seta {
+    position: absolute; /* Permite ficar por cima */
+    background: none; /* Sem fundo */
+    border: none; /* Sem borda */
+    font-size: 28px; /* Tamanho da seta */
+    cursor: pointer; /* Cursor de clique */
+    top: 35%; /* Posição vertical */
+}
+
+.esquerda {
+    left: 30px; /* Coloca a seta na esquerda */
+}
+
+.direita {
+    right: 30px; /* Coloca a seta na direita */
+}
+
+.destaque {
+    background: #f3f3f3; /* Fundo cinza */
+    padding: 50px 0; /* Espaçamento interno */
+}
+
+.produtos {
+    display: flex; /* Flexbox */
+    gap: 100px; /* Espaçamento */
+    align-items: flex-end; /* Alinha produtos pela parte inferior */
+}
+
+.destaque-centro img {
+    width: 200px; /* Produto central maior */
+    height: 260px; /* Altura maior */
+}
+
+.produto p {
+    font-size: 13px; /* Texto menor */
+    margin-bottom: 10px; /* Espaço abaixo */
+}
+
+.depoimentos {
+    padding: 60px 10%; /* Espaçamento interno */
+    background: #f5f5f5; /* Fundo cinza claro */
+    text-align: center; /* Centraliza conteúdo */
+}
+
+.depoimentos .titulo {
+    display: flex; /* Flexbox */
+    align-items: center; /* Centraliza verticalmente */
+    justify-content: center; /* Centraliza horizontalmente */
+    margin-bottom: 50px; /* Espaço abaixo */
+    gap: 20px; /* Espaçamento */
+}
+
+.depoimentos .titulo span {
+    flex: 1; /* Linha ocupa espaço */
+    height: 1px; /* Linha fina */
+    background: #999; /* Linha cinza */
+}
+
+.depoimentos .titulo h2 {
+    font-size: 18px; /* Tamanho do título */
+    font-weight: 600; /* Negrito médio */
+    letter-spacing: 2px; /* Espaço entre letras */
+}
+
+.clientes {
+    display: flex; /* Organiza os depoimentos lado a lado */
+    justify-content: center; /* Centraliza */
+    gap: 60px; /* Espaçamento */
+    flex-wrap: wrap; /* Permite quebrar linha se não couber */
+}
+
+.cliente {
+    max-width: 280px; /* Largura máxima */
+    text-align: center; /* Centraliza */
+}
+
+.cliente img {
+    width: 140px; /* Largura da imagem */
+    height: 140px; /* Altura */
+    border-radius: 50%; /* Faz a imagem ficar redonda */
+    object-fit: cover; /* Corta a imagem para preencher */
+    margin-bottom: 15px; /* Espaço abaixo */
+}
+
+.cliente h3 {
+    font-size: 18px; /* Tamanho do nome */
+    margin-bottom: 5px; /* Espaço abaixo */
+}
+
+.cliente .cidade {
+    font-size: 14px; /* Tamanho da cidade */
+    color: #555; /* Cinza escuro */
+    margin-bottom: 15px; /* Espaço abaixo */
+}
+
+.cliente .texto {
+    font-size: 13px; /* Texto pequeno */
+    line-height: 1.6; /* Espaçamento entre linhas */
+    color: #222; /* Cor cinza escuro */
+    text-align: justify; /* Justifica o texto */
+}
+
+.newsletter {
+    background: linear-gradient(90deg, #2a0a4a, #5a1bb0); /* Fundo em degradê roxo */
+    padding: 25px 0; /* Espaçamento vertical */
+    display: flex; /* Layout em linha */
+    justify-content: center; /* Centraliza conteúdo */
+    align-items: center; /* Centraliza verticalmente */
+    gap: 15px; /* Espaço entre input e botão */
+}
+
+.newsletter input {
+    width: 500px; /* Largura do input */
+    max-width: 70%; /* Se a tela for menor, ocupa no máximo 70% */
+    height: 40px; /* Altura */
+    border: none; /* Remove borda */
+    padding: 0 15px; /* Espaçamento interno lateral */
+    font-size: 16px; /* Tamanho do texto */
+    outline: none; /* Remove borda azul ao clicar */
+}
+
+.newsletter button {
+    height: 40px; /* Altura do botão */
+    padding: 0 25px; /* Espaçamento interno lateral */
+    background-color: #000; /* Fundo preto */
+    color: #fff; /* Texto branco */
+    border: none; /* Remove borda */
+    font-weight: 600; /* Negrito */
+    cursor: pointer; /* Cursor de clique */
+    letter-spacing: 1px; /* Espaço entre letras */
+}
+
+.newsletter button:hover {
+    background-color: #222; /* Fundo cinza escuro ao passar o mouse */
+}
+
+footer {
+    background: #000; /* Fundo preto */
+    color: #fff; /* Texto branco */
+    font-family: Arial, sans-serif; /* Fonte padrão */
+}
+
+.footer-container {
+    display: flex; /* Organiza colunas lado a lado */
+    justify-content: space-between; /* Espaça igualmente */
+    padding: 40px; /* Espaçamento interno */
+    flex-wrap: wrap; /* Permite quebrar linhas */
+}
+
+.footer-col {
+    width: 18%; /* Largura da coluna */
+    min-width: 180px; /* Tamanho mínimo para não ficar muito pequeno */
+}
+
+.footer h3 {
+    font-size: 14px; /* Tamanho do título */
+    margin-bottom: 15px; /* Espaço abaixo */
+    font-weight: bold; /* Negrito */
+}
+
+.footer ul {
+    list-style: none; /* Remove bolinhas da lista */
+    padding: 0; /* Remove padding padrão */
+}
+
+.footer ul li {
+    font-size: 13px; /* Tamanho da fonte */
+    margin-bottom: 8px; /* Espaço abaixo */
+    color: #ccc; /* Cinza claro */
+}
+
+.footer p {
+    font-size: 13px; /* Fonte do texto */
+    margin: 5px 0; /* Margem vertical */
+    color: #ccc; /* Cinza claro */
+}
+
+.pagamentos img {
+    width: 40px; /* Tamanho dos ícones de pagamento */
+    margin-right: 5px; /* Espaço entre eles */
+}
+
+.social img {
+    width: 40px; /* Tamanho dos ícones sociais */
+    margin: 5px; /* Espaço ao redor */
+}
+
+.selo {
+    width: 120px; /* Define tamanho do selo */
+}
+
+.footer-bottom {
+    background: #5a2ca0; /* Fundo roxo */
+    text-align: center; /* Centraliza texto */
+    padding: 10px; /* Espaçamento interno */
+    font-weight: bold; /* Texto em negrito */
+}
